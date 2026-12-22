@@ -1,7 +1,15 @@
 ![Hemant Nagar, Computer Science at IIT Jammu. A turning globe made of characters, with Redis commands in orbit around it.](hero.svg)
 
-I'm a Computer Science student at IIT Jammu (2024–2028), interested in backend and systems engineering.
-**I'm looking for a 6-month software engineering internship.**
+## About Me
+
+I am a Computer Science and Engineering undergraduate at IIT Jammu with interests in backend engineering, databases, distributed systems and machine learning.
+
+My focus is on understanding how the tools we use every day work inside. I build them from scratch, test them until they break, and measure how well they perform. So far that has led to a database that can go back in time and a search engine that runs in the terminal.
+
+- Pursuing B.Tech in Computer Science & Engineering at IIT Jammu (2024–2028)
+- Interested in Backend Engineering, System Design and Information Retrieval
+- Enjoy working on storage, networking, concurrency and search
+- Passionate about building software that keeps working when things go wrong
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-message_me-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/hemant-nagar-305822327)
 [![Redis code](https://img.shields.io/badge/Redis-see_the_code-DC382D?style=for-the-badge)](https://github.com/hemantnagar123/Redis_in_golang)
@@ -34,9 +42,3 @@ It has its own crawler, index and ranking, also in Go with only the standard lib
 ## Skills
 
 ![Go, C++, C, Python, PostgreSQL, Redis, SQLite, Docker, Git, GitHub](https://skillicons.dev/icons?i=go,cpp,c,py,postgres,redis,sqlite,docker,git,github)
-
-500+ data structures and algorithms problems solved in C++.
-
----
-
-The globe at the top is drawn by the same code that draws it on the Atlas home screen.
